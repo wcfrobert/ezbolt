@@ -6,17 +6,22 @@ build-backend = "hatchling.build"
 
 [project]
 name = "ezbolt"
-version = "0.3.0"
+version = "0.3.1"
+license = "MIT"
+license-files = ["LICENSE", "DISCLAIMER.md"]
 authors = [
   { name="wcfrobert", email="temprobertdev@gmail.com" },
 ]
-description = "ezbolt - bolt force calculations in python"
+description = "Educational python tool for exploring bolt group forces"
 readme = "README.md"
 requires-python = ">=3.7"
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
+    "Development Status :: 7 - Inactive",
+    "Intended Audience :: Education",
+    "Topic :: Education",
+    "Topic :: Scientific/Engineering",
 ]
 dependencies = [
     "numpy>=1.0",
@@ -28,7 +33,8 @@ keywords = [
     "bolt force",
     "steel connection",
     "instant center of rotation",
-    "elastic method"
+    "elastic method",
+    "educational"
 ]
 
 

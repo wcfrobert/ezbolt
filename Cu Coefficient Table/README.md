@@ -2,7 +2,7 @@
 
 ## C Coefficients Tabulated
 
-The .csv and .json files above contain over 90,000 pre-computed C coefficients. Simply import this csv into a spreadsheet, and do some XLOOKUP to find the appropriate C coefficients. No solvers necessary! The csv file contain the following columns. Note all bolts are assumed to have 3" spacing.
+The .csv and .json files above contain over 90,000 pre-computed C coefficients. Note all bolts are assumed to have 3" spacing.
 
 * `Cu Coefficient.csv`
   * **columns**: column of bolts 
